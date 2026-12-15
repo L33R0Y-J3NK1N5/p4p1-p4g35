@@ -177,6 +177,6 @@ exit 1
 
 ## References
 
-https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/configure-authorized-apps-deployed-with-a-managed-installer
-https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/applocker/use-the-applocker-windows-powershell-cmdlets
-https://www.appcontrol.ai/post/wdac-managed-installers-the-game-changer-for-application-control
+https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/configure-authorized-apps-deployed-with-a-managed-installer  
+https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/applocker/use-the-applocker-windows-powershell-cmdlets  
+https://www.appcontrol.ai/post/wdac-managed-installers-the-game-changer-for-application-control  
