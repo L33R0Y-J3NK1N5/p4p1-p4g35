@@ -8,7 +8,7 @@ tags: ["guides", "osdcloud"]
 pinned: true
 ---
 
-# Overview
+## Overview
 
 OSDCloud can be used to install a fresh, bloat-free copy of Windows 11 on a device.
 
@@ -16,7 +16,7 @@ This can be very useful for a quick wipe and fresh Windows installation that doe
 
 This guide outlines how to set up and use OSDCloud for this purpose.
 
-# Building an OSDCloud USB
+## Building an OSDCloud USB
 
 Setting up the USB itself is surprisingly simple, even though some guides make it a lot more complicated than it needs to be.
 
@@ -62,7 +62,7 @@ New-OSDCloudISO -WorkspacePath $WorkingDir
 New-OSDCloudUSB -WorkspacePath $WorkingDir
 ```
 
-# Using an OSDCloud USB
+## Using an OSDCloud USB
 
 Once you have powered the device off and assigned it to the appropriate user via Intune, boot and install using the USB
 
@@ -85,7 +85,7 @@ Start-OSDCloudGUI
 7. If successful, Windows will boot to the startup screen. (or Autopilot OOBE login screen if company-joined)
 
 
-# References
+## References
 
 https://akosbakos.ch/osdcloud-1-basics/  
 https://www.osdcloud.com/  

@@ -8,15 +8,15 @@ tags: ["guides", "intune"]
 pinned: true
 ---
 
-# Overview
+## Overview
 
 This guide outlines a workaround method to configure a 'Managed Installer' as part of a WDAC policy, via a Win32 Intune application.
 
-Intune is annoying and only lets you toggle itself as a 'Managed Installer', and the CSP/profiles don't work (for a reason I can't remember).
+Intune is annoying and only lets you toggle itself as a 'Managed Installer', and the CSP/OMA-URI profiles don't work (for a reason I can't remember).
 
 For this example, we will be appending 'Chocolatey' as a Managed Installer to an existing and currently deployed WDAC config.
 
-# Creating the XML
+## Creating the XML
 
 This could be wrong, I'm going off my memory on how I did it last time. If it's doesn't work, find a guide somewhere else as this should be well documented.
 
@@ -64,6 +64,8 @@ Get-ChildItem "C:\Path\To\Chocolatey.exe" | Get-AppLockerFileInformation | New-A
     </FilePathRule>
   </RuleCollection>
 ```
+
+## Example XML
 
 Here is an example of what a finished XML looks like (In this case, for Autodesk installers instead of Chocolatey).
 
@@ -152,7 +154,7 @@ Here is an example of what a finished XML looks like (In this case, for Autodesk
 
 6. Package the created XML into an .intunewin for upload to Intune.
 
-# Intune App Deployment
+## Intune App Deployment
 
 Now that you have an .intunewin file containing the .xml with the 'Managed Installer'. You can create the Win32 app on Intune.
 
@@ -172,3 +174,9 @@ exit 0
 Write-Host "nay"
 exit 1
 ```
+
+## References
+
+https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/configure-authorized-apps-deployed-with-a-managed-installer
+https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/applocker/use-the-applocker-windows-powershell-cmdlets
+https://www.appcontrol.ai/post/wdac-managed-installers-the-game-changer-for-application-control
