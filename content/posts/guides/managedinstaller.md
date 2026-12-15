@@ -65,6 +65,8 @@ Get-ChildItem "C:\Path\To\Chocolatey.exe" | Get-AppLockerFileInformation | New-A
   </RuleCollection>
 ```
 
+6. Package the created XML into an .intunewin for upload to Intune.
+
 ## Example XML
 
 Here is an example of what a finished XML looks like (In this case, for Autodesk installers instead of Chocolatey).
@@ -151,8 +153,6 @@ Here is an example of what a finished XML looks like (In this case, for Autodesk
   <RuleCollection Type="Appx" EnforcementMode="NotConfigured" />
 </AppLockerPolicy>
 ```
-
-6. Package the created XML into an .intunewin for upload to Intune.
 
 ## Intune App Deployment
 
