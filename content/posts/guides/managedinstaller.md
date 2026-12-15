@@ -1,10 +1,10 @@
 ---
 
-title: "Using OSDCloud"
-description: "This post outlines how I use OSDCloud for clean Windows installations"
-publishDate: "13 November 2026"
-updatedDate: "13 November 2026"
-tags: ["guides", "osdcloud"]
+title: "Intune Custom Managed Installer"
+description: "This post outlines how I created a WDAC Managed Installer using a Win32 App via Intune"
+publishDate: "15 December 2026"
+updatedDate: "15 December 2026"
+tags: ["guides", "intune"]
 pinned: true
 ---
 
