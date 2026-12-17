@@ -2,8 +2,8 @@
 
 title: "Uninstalling Applications Silently with Powershell"
 description: "This post outlines how I use Powershell to uninstall applications depending on their type"
-publishDate: "17 November 2026"
-updatedDate: "17 November 2026"
+publishDate: "17 December 2026"
+updatedDate: "17 December 2026"
 tags: ["guides", "powershell"]
 pinned: true
 ---
